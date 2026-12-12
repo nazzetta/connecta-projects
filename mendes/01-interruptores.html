@@ -49,7 +49,35 @@
  @media print { main { padding:0 20px } h2 { break-after:avoid } tr, figure, .box, .warn { break-inside:avoid } .cx-head, .cx-foot, th, .kpi, tr.un td, .box, .warn { -webkit-print-color-adjust:exact; print-color-adjust:exact } }
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1822"><style id="cx-escuro">
+/* Connecta · modo escuro dos documentos de cliente publicados (segue o aparelho).
+   O publicar.py põe este CSS no fim do <head> de cada documento, só na cópia publicada.
+   Vale para o modelo de documento da Connecta (cx-head, kpi, box, note, warn, tabelas…).
+   Plantas e esquemas continuam claros, como papel, só um pouco escurecidos para não ofuscar. */
+@media screen and (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --ink: #dfe7ee; --muted: #9db0c0; --line: #2a3c4d; --neut: #162331 }
+  html, body { background: #0e1822 }
+  body { color: var(--ink) }
+  h1, h2, h3, h4, .cx-head .doc b, td.id { color: #f3f7fa }
+  a { color: #5fd3db }
+  .cx-head { background: #162331 }
+  .cx-head img { filter: invert(1) hue-rotate(180deg) brightness(1.1) }
+  th { background: #1f3a52 }
+  .kpi:not(.t):not(.w) { border-top-color: #4f7a9c }
+  .note { background: #0f3036 }
+  .warn, tr.un td { background: #33270f }
+  .banner { background: #1f3a52 }
+  .muted, tr.opt td { color: var(--muted) }
+  tr.opt td.id { color: #8796a3 }
+  td.z { color: #66778a }
+  tr.nr td { border-top-color: #3d5266 }
+  [style*="color:#c8102e"] { color: #ff6b7d !important }
+  /* papel: plantas e esquemas */
+  .diag, .diagram, .svgwrap, .plan { background: #fff; border-color: #fff }
+  figure img, .diag, .diagram, .svgwrap, .plan { filter: brightness(.9) }
+  figure img { border-color: #2a3c4d; background: #fff }
+}
+</style><meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Connecta Automação">
 <meta property="og:title" content="Interruptores · Cel. Ricardo Mendes">

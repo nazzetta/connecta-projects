@@ -44,7 +44,19 @@
     .abrir { padding: 8px 10px; font-size: 13px; }
     .rev { margin-left: 0; margin-top: 4px; }
   }
+  /* modo escuro: segue o aparelho */
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --neutro: #0e1822; --texto2: #9db0c0; --linha: #2a3c4d; }
+    body { color: #f3f7fa; }
+    header { background: #162331; }
+    header .faixa img { filter: invert(1) hue-rotate(180deg) brightness(1.1); }
+    a.item, div.item { background: #162331; }
+    a.item:hover { box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+    .num { background: #1f3a52; }
+    div.item .num { background: #4a5866; }
+  }
 </style>
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1822" />
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Connecta Automação">
 <meta property="og:title" content="Cel. Ricardo Mendes">
@@ -61,12 +73,12 @@
 <section class="hero"><div class="faixa">
   <small data-en="Automation project">Projeto de automação</small>
   <h1>Cel. Ricardo Mendes</h1>
-  <p><span data-en="Always the latest version of each system. Updated on">Sempre a versão mais recente de cada sistema. Atualizado em</span> <span data-date="2026-12-11">11/12/2026</span>.</p>
+  <p><span data-en="Always the latest version of each system. Updated on">Sempre a versão mais recente de cada sistema. Atualizado em</span> <span data-date="2026-12-12">12/12/2026</span>.</p>
 </div></section>
 <main>
   <div class="lista">
     <a class="item" href="01-interruptores.html"><div class="num">01</div><div class="info"><h2><span data-en="Interruptores">Interruptores</span> <span class="rev" data-en="R02">R02</span></h2><p><span data-en="Updated on">Atualizado em</span> <span data-date="2026-12-11">11/12/2026</span></p></div><span class="abrir" data-en="Open">Abrir</span></a>
-    <a class="item" href="02-som.html"><div class="num">02</div><div class="info"><h2><span data-en="Som">Som</span> <span class="rev" data-en="R01">R01</span></h2><p><span data-en="Updated on">Atualizado em</span> <span data-date="2026-12-11">11/12/2026</span></p></div><span class="abrir" data-en="Open">Abrir</span></a>
+    <a class="item" href="02-som.html"><div class="num">02</div><div class="info"><h2><span data-en="Som">Som</span> <span class="rev" data-en="R02">R02</span></h2><p><span data-en="Updated on">Atualizado em</span> <span data-date="2026-12-12">12/12/2026</span></p></div><span class="abrir" data-en="Open">Abrir</span></a>
   </div>
   <p class="nota" data-en="This link always shows the latest revision. Documents in Portuguese. Confidential: do not share the link or the password.">Este link mostra sempre a revisão mais recente. Documentos confidenciais: não compartilhe o link nem a senha.</p>
 </main>
