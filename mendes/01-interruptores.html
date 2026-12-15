@@ -48,6 +48,10 @@
  @media (max-width:600px) { table { font-size:13px } .stack thead { display:none } .stack tr { display:grid; padding-block:10px; border-bottom:1px solid var(--line) } .stack td { display:flow-root; border:0; padding:3px 0; padding-inline-start:7.5em; text-align:start; white-space:normal } .stack td::before { content:attr(data-l); float:inline-start; width:7em; margin-inline-start:-7.5em; color:var(--muted); font-weight:400 } .stack td:empty { display:none } tr.nr td { border-top:0 } }
  @media print { main { padding:0 20px } h2 { break-after:avoid } tr, figure, .box, .warn { break-inside:avoid } .cx-head, .cx-foot, th, .kpi, tr.un td, .box, .warn { -webkit-print-color-adjust:exact; print-color-adjust:exact } }
  .alert { background:#fdecea; border:2px solid #c62828; border-left:8px solid #c62828; border-radius:8px; padding:14px 18px; margin:16px 0 20px }
+ .alert, .alert p, .alert li, .alert b { color:#3b0d0d !important; background-color:transparent }
+ .alert { background:#fdecea !important; border-color:#c62828 !important }
+ .alert a { color:#0b5f66 !important; font-weight:600 }
+ .alert h2 { color:#b71c1c !important }
  .alert h2 { margin:0 0 6px; padding:0; border:0; color:#b71c1c; font-size:20px }
  .alert p { margin:6px 0 }
  .st { display:inline-block; font-size:12px; font-weight:700; padding:2px 8px; border-radius:10px; background:#c62828; color:#fff; white-space:nowrap }
