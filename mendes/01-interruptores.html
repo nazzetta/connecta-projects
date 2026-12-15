@@ -108,17 +108,24 @@
 
 
  <div class="alert" id="paralelos">
-  <h2>Atenção: os paralelos virtuais ainda não foram configurados</h2>
-  <p class="prev"><b>Previsão: a configuração dos interruptores e dos paralelos virtuais está programada para o dia 16/12/2026.</b></p>
-  <p>Os interruptores estão instalados, mas os <b>paralelos virtuais</b> (as teclas “espelho”, que comandam a luz ligada em outro interruptor) <b>ainda não funcionam</b>: o <b>gateway (hub) Zigbee ainda não foi configurado</b>. Os paralelos, as cenas e o controle pelo app dependem dele.</p>
-  <p>Até a configuração:</p>
+  <h2>Atenção: ainda falta programar os interruptores</h2>
+  <p class="prev"><b>A programação dos interruptores está marcada para o dia 16/12/2026.</b></p>
+  <p>Os interruptores <b>já estão instalados</b>. O que falta é <b>programá-los</b>. A programação é feita pelo aplicativo do celular, por meio de uma central sem fio (o <b>gateway</b>), que ainda não foi configurada.</p>
+  <p>Até lá, é normal que:</p>
   <ul>
-   <li>Cada interruptor só acende e apaga os circuitos ligados <b>fisicamente</b> a ele.</li>
-   <li>As teclas marcadas como <b>espelho</b> e as teclas de <b>cena</b> ainda não fazem nada.</li>
-   <li>Os pontos <b>só com fase e neutro</b> (segunda cabeceira das Suítes 01 e 02 e o ponto 2 da Circulação) ainda não acendem nenhuma luz.</li>
+   <li>Cada interruptor acenda <b>só as luzes ligadas por fio nele</b>.</li>
+   <li>Alguns botões <b>ainda não façam nada</b>: os que vão acender a luz de outro ponto (por exemplo, apagar a luz do quarto pela cabeceira da cama) e os botões de <b>cena</b> (como “Dormir” ou “Apagar tudo”).</li>
+   <li>A <b>segunda cabeceira das Suítes 01 e 02</b> e o <b>segundo interruptor da Circulação</b> não acendam nenhuma luz. Eles funcionam só pelo sem fio.</li>
   </ul>
-  <p>Isso é esperado nesta etapa e não indica defeito. Depois que o gateway for configurado, os paralelos serão programados no app (previsto para 16/12/2026). A lista de paralelos e o andamento estão na seção <a href="#lista-paralelos">Paralelos virtuais</a>.</p>
+  <p><b>Isso não é defeito.</b> Depois da programação, esses botões passam a funcionar. A lista está logo abaixo, em <a href="#lista-paralelos">O que passa a funcionar depois da programação</a>.</p>
  </div>
+ <h2 id="lista-paralelos">O que passa a funcionar depois da programação</h2>
+ <p><b>Programação marcada para 16/12/2026.</b> São botões que vão acender a luz de outro ponto do mesmo cômodo, sem nenhum fio novo: a ligação é feita pelo aplicativo.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Cômodo</th><th>Botão</th><th>O que vai acender</th><th>Situação</th></tr></thead>
+  <tbody><tr><td class="c">Suíte 04 Master</td><td>Interruptor da porta · botão 3</td><td>Uma luz da cabeceira A</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira A · botão 4</td><td>Uma luz da porta</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira B · botões 3 e 4</td><td>As mesmas luzes da cabeceira A</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Circulação</td><td>Segundo interruptor · botões 1 a 3</td><td>As mesmas luzes do primeiro interruptor</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 03</td><td>Cabeceira · botão 3</td><td>Uma luz da porta</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 02</td><td>Interruptor da porta · botões 2 a 4</td><td>As luzes da cabeceira</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 02</td><td>Segunda cabeceira · botões 1 a 4</td><td>As mesmas luzes da primeira cabeceira</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira · botão 3</td><td>Uma luz da porta</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Suíte 01</td><td>Segunda cabeceira · botões 1 a 3</td><td>As mesmas luzes da primeira cabeceira</td><td><span class="st">Marcado para 16/12</span></td></tr><tr><td class="c">Interruptores grandes (4x4)</td><td>Botões ligados a outros pontos</td><td>Conforme a programação de cada cômodo</td><td><span class="st">Marcado para 16/12</span></td></tr></tbody></table></div>
+ <h2>Detalhes técnicos (para o instalador)</h2>
+ <p class="sub">Daqui para baixo está a relação técnica usada na obra: modelo de cada interruptor, fios e programação.</p>
  <div class="kpis">
   <div class="kpi"><b>19</b><span>pontos com X8AG<br>(4x2, vidro)</span></div>
   <div class="kpi t"><b>9</b><span>caixas com X3F<br>(tomada, USB, interruptor)</span></div>
@@ -137,11 +144,6 @@
  </div>
 
 
- <h2 id="lista-paralelos">Paralelos virtuais</h2>
- <p><b>Configuração prevista para 16/12/2026.</b> Vínculos feitos no app (controle múltiplo pelo gateway Zigbee). Nenhum fio novo: a tecla de um interruptor passa a comandar o relé de outro.</p>
- <div class="scroll"><table class="stack">
-  <thead><tr><th>Cômodo</th><th>Tecla espelho</th><th>Comanda</th><th>Status</th></tr></thead>
-  <tbody><tr><td class="c">Suíte 04 Master</td><td>Porta · tecla 3</td><td>Uma carga da cabeceira A</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira A · tecla 4</td><td>Uma carga da porta</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira B · teclas 3–4</td><td>Cabeceira A (mesma ordem)</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Circulação</td><td>Ponto 2 · teclas 1–3</td><td>Ponto 1 · teclas 1–3</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 03</td><td>Cabeceira · tecla 3</td><td>Uma carga da porta</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 02</td><td>Porta · teclas 2–4</td><td>Cabeceira · teclas 1–3</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 02</td><td>Cabeceira (só fase e neutro) · teclas 1–4</td><td>Cabeceira · teclas 1–4</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira · tecla 3</td><td>Uma carga da porta (4x4)</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira (só fase e neutro) · teclas 1–3</td><td>Cabeceira · teclas 1–3</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Caixas 4x4</td><td>Vínculos com outros pontos</td><td>Conforme a programação de cada cômodo</td><td><span class="st">Previsto 16/12</span></td></tr></tbody></table></div>
  <h2>1. Pavimento superior</h2>
  <div class="scroll"><table class="stack">
   <thead><tr><th>Cômodo</th><th>Ponto</th><th class="n">Retornos</th><th>Modelo X8AG</th><th>Teclas e observações</th></tr></thead>
