@@ -51,6 +51,7 @@
  .alert, .alert p, .alert li, .alert b { color:#3b0d0d !important; background-color:transparent }
  .alert { background:#fdecea !important; border-color:#c62828 !important }
  .alert a { color:#0b5f66 !important; font-weight:600 }
+ .alert p.prev { background:#fff !important; border:1px solid #c62828; border-radius:6px; padding:8px 12px; font-size:16px }
  .alert h2 { color:#b71c1c !important }
  .alert h2 { margin:0 0 6px; padding:0; border:0; color:#b71c1c; font-size:20px }
  .alert p { margin:6px 0 }
@@ -108,6 +109,7 @@
 
  <div class="alert" id="paralelos">
   <h2>Atenção: os paralelos virtuais ainda não foram configurados</h2>
+  <p class="prev"><b>Previsão: a configuração dos interruptores e dos paralelos virtuais está programada para amanhã, quarta-feira, 16/12/2026.</b></p>
   <p>Os interruptores estão instalados, mas os <b>paralelos virtuais</b> (as teclas “espelho”, que comandam a luz ligada em outro interruptor) <b>ainda não funcionam</b>: o <b>gateway (hub) Zigbee ainda não foi instalado</b>. Os paralelos, as cenas e o controle pelo app dependem dele.</p>
   <p>Até a configuração:</p>
   <ul>
@@ -115,7 +117,7 @@
    <li>As teclas marcadas como <b>espelho</b> e as teclas de <b>cena</b> ainda não fazem nada.</li>
    <li>Os pontos <b>só com fase e neutro</b> (segunda cabeceira das Suítes 01 e 02 e o ponto 2 da Circulação) ainda não acendem nenhuma luz.</li>
   </ul>
-  <p>Isso é esperado nesta etapa e não indica defeito. Depois que o gateway for instalado, os paralelos serão configurados no app. A lista de paralelos e o andamento estão na seção <a href="#lista-paralelos">Paralelos virtuais</a>.</p>
+  <p>Isso é esperado nesta etapa e não indica defeito. Depois que o gateway for instalado, os paralelos serão configurados no app (previsto para 16/12/2026). A lista de paralelos e o andamento estão na seção <a href="#lista-paralelos">Paralelos virtuais</a>.</p>
  </div>
  <div class="kpis">
   <div class="kpi"><b>19</b><span>pontos com X8AG<br>(4x2, vidro)</span></div>
@@ -136,10 +138,10 @@
 
 
  <h2 id="lista-paralelos">Paralelos virtuais</h2>
- <p>Vínculos feitos no app (controle múltiplo pelo gateway Zigbee). Nenhum fio novo: a tecla de um interruptor passa a comandar o relé de outro.</p>
+ <p><b>Configuração prevista para 16/12/2026.</b> Vínculos feitos no app (controle múltiplo pelo gateway Zigbee). Nenhum fio novo: a tecla de um interruptor passa a comandar o relé de outro.</p>
  <div class="scroll"><table class="stack">
   <thead><tr><th>Cômodo</th><th>Tecla espelho</th><th>Comanda</th><th>Status</th></tr></thead>
-  <tbody><tr><td class="c">Suíte 04 Master</td><td>Porta · tecla 3</td><td>Uma carga da cabeceira A</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira A · tecla 4</td><td>Uma carga da porta</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira B · teclas 3–4</td><td>Cabeceira A (mesma ordem)</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Circulação</td><td>Ponto 2 · teclas 1–3</td><td>Ponto 1 · teclas 1–3</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 03</td><td>Cabeceira · tecla 3</td><td>Uma carga da porta</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 02</td><td>Porta · teclas 2–4</td><td>Cabeceira · teclas 1–3</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 02</td><td>Cabeceira (só fase e neutro) · teclas 1–4</td><td>Cabeceira · teclas 1–4</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira · tecla 3</td><td>Uma carga da porta (4x4)</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira (só fase e neutro) · teclas 1–3</td><td>Cabeceira · teclas 1–3</td><td><span class="st">Aguardando gateway</span></td></tr><tr><td class="c">Caixas 4x4</td><td>Vínculos com outros pontos</td><td>Conforme a programação de cada cômodo</td><td><span class="st">Aguardando gateway</span></td></tr></tbody></table></div>
+  <tbody><tr><td class="c">Suíte 04 Master</td><td>Porta · tecla 3</td><td>Uma carga da cabeceira A</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira A · tecla 4</td><td>Uma carga da porta</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 04 Master</td><td>Cabeceira B · teclas 3–4</td><td>Cabeceira A (mesma ordem)</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Circulação</td><td>Ponto 2 · teclas 1–3</td><td>Ponto 1 · teclas 1–3</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 03</td><td>Cabeceira · tecla 3</td><td>Uma carga da porta</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 02</td><td>Porta · teclas 2–4</td><td>Cabeceira · teclas 1–3</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 02</td><td>Cabeceira (só fase e neutro) · teclas 1–4</td><td>Cabeceira · teclas 1–4</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira · tecla 3</td><td>Uma carga da porta (4x4)</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Suíte 01</td><td>Cabeceira (só fase e neutro) · teclas 1–3</td><td>Cabeceira · teclas 1–3</td><td><span class="st">Previsto 16/12</span></td></tr><tr><td class="c">Caixas 4x4</td><td>Vínculos com outros pontos</td><td>Conforme a programação de cada cômodo</td><td><span class="st">Previsto 16/12</span></td></tr></tbody></table></div>
  <h2>1. Pavimento superior</h2>
  <div class="scroll"><table class="stack">
   <thead><tr><th>Cômodo</th><th>Ponto</th><th class="n">Retornos</th><th>Modelo X8AG</th><th>Teclas e observações</th></tr></thead>
